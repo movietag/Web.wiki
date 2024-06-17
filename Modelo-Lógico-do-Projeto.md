@@ -1,1 +1,1 @@
-![image](https://github.com/movietag/Web/assets/101594185/368be2d4-7b3c-466e-a412-fed5aca2a8f4)
+![image](https://github.com/movietag/Web/assets/101594185/d3325e03-6009-4b81-b960-bdc1410f6663)
