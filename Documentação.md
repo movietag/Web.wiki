@@ -47,6 +47,11 @@ Usuários podem avaliar, acessar e comentar produções; acessar, favoritar e av
 
 ## Prototipação de Telas
 
+### Tela Inicial Web
+![image](https://github.com/user-attachments/assets/9db38904-3048-4ec0-a326-4c9af69f52d6)
+
+
+
 ## Implementação
 
 ### Tela Inicial
