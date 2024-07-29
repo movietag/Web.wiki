@@ -32,22 +32,18 @@ Usuários podem avaliar, acessar e comentar produções; acessar, favoritar e av
 | 20     | Administrador  | Como administrador, eu quero gerenciar usuários                                                    | Para controlar o acesso ao sistema                       | Could          | Média            | Pendente      |
 
 ## Casos de Uso
-
-*Inserir detalhes dos casos de uso aqui.*
+![image](https://github.com/user-attachments/assets/a8daf95c-30ed-4e75-90e8-6e8985df6479)
 
 ## Diagramas de Atividades
-
-*Inserir diagramas de atividades aqui.*
+![image](https://github.com/user-attachments/assets/d0fe2926-54f9-45d6-bd60-f1636cab04db)
 
 ## Modelo de Dados
 
 ### Modelo Conceitual
-
-*Inserir modelo conceitual aqui.*
+![image](https://github.com/user-attachments/assets/6d813ea7-7b13-4a19-8b28-c75d8569be29)
 
 ### Modelo Lógico
-
-*Inserir modelo lógico aqui.*
+![image](https://github.com/user-attachments/assets/795cecd0-82b2-4e2d-8122-caf4d29890a4)
 
 ## Prototipação de Telas
 
