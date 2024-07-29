@@ -50,21 +50,19 @@ Usuários podem avaliar, acessar e comentar produções; acessar, favoritar e av
 ## Implementação
 
 ### Tela Inicial
+![image](https://github.com/user-attachments/assets/c87bcf50-132f-4ddc-901d-ac9a2d7127b2)
 
-*Inserir imagem ou link para a tela inicial.*
+### Pesquisa
+![image](https://github.com/user-attachments/assets/7231093d-c66f-4c88-a821-9311974e6079)
 
 ### Tela Visualização de Produção
-
-*Inserir imagem ou link para a tela de visualização de produção.*
+![image](https://github.com/user-attachments/assets/9fcfe1df-5684-406b-9c63-50dcfb08a03d)
 
 ### Tela Visualização de Integrante
-
-*Inserir imagem ou link para a tela de visualização de integrante.*
+![image](https://github.com/user-attachments/assets/54a667ee-c359-43e9-b9c3-256d56a0e04a)
 
 ### Tela Visualização de Tag
-
-*Inserir imagem ou link para a tela de visualização de tag.*
+![image](https://github.com/user-attachments/assets/826f7d86-c9c8-441e-b6e4-59f69daac5b5)
 
 ### Tela Busca Avançada
-
-*Inserir imagem ou link para a tela de busca avançada.*
+![image](https://github.com/user-attachments/assets/98dd8362-d5ae-409d-bd10-79354b39a1bd)
