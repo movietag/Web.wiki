@@ -2,7 +2,7 @@
 
 ## Minimundo
 
-O sistema proposto para "Movie Tag" conterá as informações aqui detalhadas. Das produções audiovisuais serão armazenados id e o id da API. Das tags serão armazenados id e nome. Dos comentários devem ser armazenados id, o texto e a data/hora que o comentário foi feito. Dos usuários devem ser armazenados id, email, usuario, senha e o caminho da imagem de perfil no servidor. 
+O sistema proposto para "Movie Tag" conterá as informações aqui detalhadas. Das produções audiovisuais serão armazenados id e o id da API. Das tags serão armazenados id e nome. Dos comentários devem ser armazenados id, o texto e a data/hora que o comentário foi feito. Dos usuários devem ser armazenados id, email, usuario, senha e o caminho da imagem de perfil no servidor. Das listas serão armazenadas o nome e o id. Usuários podem avaliar, acessar e comentar produções; acessar, favoritar e avaliar as tag; acessar e criar novas listas. 
 
 ## Histórias de Usuário
 
