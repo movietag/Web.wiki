@@ -39,6 +39,7 @@ Usuários podem avaliar, acessar e comentar produções; acessar, favoritar e av
 
 ## Modelo de Dados
 
+
 ### Modelo Conceitual
 ![image](https://github.com/user-attachments/assets/6d813ea7-7b13-4a19-8b28-c75d8569be29)
 
@@ -46,6 +47,10 @@ Usuários podem avaliar, acessar e comentar produções; acessar, favoritar e av
 ![image](https://github.com/user-attachments/assets/795cecd0-82b2-4e2d-8122-caf4d29890a4)
 
 ## Prototipação de Telas
+
+### Link do Protótipo Web: [Protótipo QuanUX Web](https://app.quant-ux.com/#/test.html?h=a2aa10aMmoy6p0Ez9UIMNB81SzpHO0JlD03FXMkYKkyxoBzA9VqGrqtjqmBi&ln=en)
+
+### Link do Protótipo Mobile: [Protótipo QuantUX Mobile](https://app.quant-ux.com/#/test.html?h=a2aa10aUfoMBgWK7CHvO7R8nVKivySXinkHeBPgJLhdtEuyC1ms0O37PsupW&ln=en)
 
 ### Tela Inicial Web
 ![image](https://github.com/user-attachments/assets/9db38904-3048-4ec0-a326-4c9af69f52d6)
